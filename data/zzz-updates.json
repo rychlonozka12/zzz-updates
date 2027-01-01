@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "patchVersion": "3.4",
-  "updatedAt": "2027-01-01T00:00:00Z",
-  "dataNotes": "Starter Version 3.4 static update manifest for GitHub Pages. To publish a new patch (e.g. 3.5), bump patchVersion and updatedAt, then append new/updated agents, bangboos, or banner entries below.",
+  "updatedAt": "2027-01-01T20:52:00Z",
+  "dataNotes": "Version 3.4 static update manifest for GitHub Pages. Added missing Kafka and Alice rerun banner entries.",
   "agents": [
     {
       "id": "sunbringer",
@@ -102,6 +102,17 @@
       "note": "Headline Genesis Flare Armorer S-Rank Signal Search."
     },
     {
+      "id": "banner-3.4-p1-kafka",
+      "name": "Kafka",
+      "entityType": "agent",
+      "entityId": "kafka",
+      "phase": "Version 3.4 Phase 1",
+      "startDate": "2026-12-16",
+      "endDate": "2027-01-06",
+      "status": "confirmed",
+      "note": "S-Rank Signal Search rerun."
+    },
+    {
       "id": "banner-3.4-p2-robin",
       "name": "Robin",
       "entityType": "agent",
@@ -111,6 +122,17 @@
       "endDate": "2027-01-27",
       "status": "confirmed",
       "note": "Ether Defense S-Rank Signal Search."
+    },
+    {
+      "id": "banner-3.4-p2-alice",
+      "name": "Alice",
+      "entityType": "agent",
+      "entityId": "alice",
+      "phase": "Version 3.4 Phase 2",
+      "startDate": "2027-01-06",
+      "endDate": "2027-01-27",
+      "status": "confirmed",
+      "note": "S-Rank Signal Search rerun."
     },
     {
       "id": "banner-3.4-boo-sleepwalker",
