@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "patchVersion": "3.4",
+  "updatedAt": "2027-01-01T00:00:00Z",
+  "dataNotes": "Starter Version 3.4 static update manifest for GitHub Pages. To publish a new patch (e.g. 3.5), bump patchVersion and updatedAt, then append new/updated agents, bangboos, or banner entries below.",
+  "agents": [
+    {
+      "id": "sunbringer",
+      "name": "Sunbringer",
+      "rank": "S",
+      "attribute": "Genesis Flare",
+      "specialty": "Armorer",
+      "faction": "Roscaelifer",
+      "strCompatible": false,
+      "build": {
+        "overview": "Genesis Flare Armorer carry scaling Sharp DMG from DEF and Laceration DMG (150% base) with >100% CRIT Rate multi-crits via Embermark and Automatic Sharpness Accumulation.",
+        "wEngines": [
+          {
+            "name": "Dragonfire Mirage",
+            "tier": "BiS",
+            "note": "Signature DEF + CRIT Rate + Laceration DMG Armorer W-Engine"
+          },
+          {
+            "name": "Crimson Thirst",
+            "tier": "Strong",
+            "note": "Strong alternative S-Rank Armorer CRIT/DEF option"
+          },
+          {
+            "name": "Furnace Guard",
+            "tier": "F2P",
+            "note": "Accessible DEF + Sharpness Accumulation F2P Armorer engine"
+          }
+        ],
+        "disc4pc": {
+          "name": "Monument of the Star",
+          "note": "Best-in-slot 4pc for DEF-scaling Armorer Sharp DMG & Laceration output.",
+          "alt": "Thorned Rose 4pc while farming Monument of the Star."
+        },
+        "disc2pc": {
+          "name": "Woodpecker Electro",
+          "note": "+8% CRIT Rate helps push past 100% CRIT Rate for multi-crit Laceration.",
+          "alt": "Inferno Metal 2pc if CRIT Rate is already comfortably capped."
+        },
+        "mainStats": {
+          "disc4": "CRIT Rate / CRIT DMG",
+          "disc5": "Fire DMG / PEN Ratio / DEF%",
+          "disc6": "DEF% / Automatic Sharpness Accumulation",
+          "guidance": "Prioritize reaching 100%+ CRIT Rate for Armorer Laceration multi-crits, then stack DEF% and CRIT DMG. Avoid standard Energy Regen and ATK%."
+        },
+        "substats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "DEF%",
+          "PEN"
+        ],
+        "upgradePriority": {
+          "skills": [
+            "Core Passive",
+            "Special Attack",
+            "Basic Attack",
+            "Chain / Ultimate",
+            "Assist",
+            "Dodge"
+          ],
+          "skillNote": "Max Core Passive and Special/Basic first to amplify Embermark and Sharp DMG scaling.",
+          "buildOrder": "1. Lv. 60 + Core F -> 2. Lv. 60 Armorer W-Engine -> 3. Correct Main Stats -> 4. Priority Skills Lv. 11-12 -> 5. CRIT/DEF Substats."
+        },
+        "notes": "Confirmed Version 3.4 headline Armorer. Pairs cleanly with Robin, Sleepwalker Boo, and Fire/Armorer or Support buffers."
+      }
+    }
+  ],
+  "bangboos": [
+    {
+      "id": "sleepwalker-boo",
+      "name": "Sleepwalker Boo",
+      "rank": "S",
+      "attribute": "Physical",
+      "faction": "Roscaelifer",
+      "roleTag": "Armorer / Buff",
+      "activeSkill": "Dreamy Charge: Charges toward enemies in a half-asleep burst dealing Physical DMG and triggering follow-up synergy with Sunbringer.",
+      "passiveCondition": {
+        "type": "agent",
+        "value": "Sunbringer",
+        "minCount": 1,
+        "minCountAt3Star": null,
+        "requirementText": "Sunbringer in squad",
+        "effectSummary": "Boosts active skill damage and grants bonus synergy utility whenever Sunbringer is deployed in the squad."
+      },
+      "notes": "Signature S-Rank Bangboo introduced alongside Sunbringer in Version 3.4."
+    }
+  ],
+  "banners": [
+    {
+      "id": "banner-3.4-p1-sunbringer",
+      "name": "Sunbringer",
+      "entityType": "agent",
+      "entityId": "sunbringer",
+      "phase": "Version 3.4 Phase 1",
+      "startDate": "2026-12-16",
+      "endDate": "2027-01-06",
+      "status": "confirmed",
+      "note": "Headline Genesis Flare Armorer S-Rank Signal Search."
+    },
+    {
+      "id": "banner-3.4-p2-robin",
+      "name": "Robin",
+      "entityType": "agent",
+      "entityId": "robin",
+      "phase": "Version 3.4 Phase 2",
+      "startDate": "2027-01-06",
+      "endDate": "2027-01-27",
+      "status": "confirmed",
+      "note": "Ether Defense S-Rank Signal Search."
+    },
+    {
+      "id": "banner-3.4-boo-sleepwalker",
+      "name": "Sleepwalker Boo",
+      "entityType": "bangboo",
+      "entityId": "sleepwalker-boo",
+      "phase": "Version 3.4 Bangboo Channel",
+      "startDate": "2026-12-16",
+      "endDate": "2027-01-27",
+      "status": "confirmed",
+      "note": "Featured S-Rank Bangboo (Boopons only — 0 Polychromes)."
+    }
+  ]
+}
